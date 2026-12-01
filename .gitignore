@@ -1,0 +1,35 @@
+# Python virtual environment (rebuilt with `uv sync`)
+.venv/
+venv/
+
+# Python bytecode cache (created automatically when code runs)
+__pycache__/
+*.py[cod]
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Databases: your personal expense data
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

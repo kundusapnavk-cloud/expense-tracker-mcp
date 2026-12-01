@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "expense-tracker": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "-m", "expense_tracker.server"],
+      "env": {}
+    }
+  }
+}
